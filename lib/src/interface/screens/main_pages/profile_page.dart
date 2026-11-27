@@ -470,14 +470,14 @@ class _ProfilePageState extends ConsumerState<ProfilePage> {
             onTap: () => _openChapter(user),
           ),
           const Divider(height: 1, color: Color(0xFFF2F3F5)),
-          _menuRow(
-            icon: Icons.badge_outlined,
-            tint: const Color(0xFFE8F8EF),
-            iconColor: const Color(0xFF22A06B),
-            title: 'My Membership',
-            subtitle: 'Membership type, validity and details',
-            onTap: () => _navigation.pushNamed('MySubscriptionPage'),
-          ),
+          // _menuRow(
+          //   icon: Icons.badge_outlined,
+          //   tint: const Color(0xFFE8F8EF),
+          //   iconColor: const Color(0xFF22A06B),
+          //   title: 'My Membership',
+          //   subtitle: 'Membership type, validity and details',
+          //   onTap: () => _navigation.pushNamed('MySubscriptionPage'),
+          // ),
         ],
       ),
     );

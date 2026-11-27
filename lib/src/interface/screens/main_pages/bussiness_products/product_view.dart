@@ -350,7 +350,7 @@ class _ProductViewState extends ConsumerState<ProductView> {
           ),
           floatingActionButtonLocation: FloatingActionButtonLocation.endFloat,
           floatingActionButton: Padding(
-            padding: const EdgeInsets.only(bottom: 60),
+            padding: const EdgeInsets.only(bottom: 78),
             child: Material(
               color: kCommunityOrange,
               elevation: 4,

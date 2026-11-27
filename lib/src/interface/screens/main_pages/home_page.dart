@@ -1284,7 +1284,7 @@ class _HomePageState extends ConsumerState<HomePage> {
                         const SizedBox(width: 8),
                         Expanded(
                           child: Text(
-                            '${widget.user.chapter?.name ?? 'HEF'} District Committee',
+                            '${widget.user.chapter?.name ?? 'HEF'} PST',
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
                             style: const TextStyle(
